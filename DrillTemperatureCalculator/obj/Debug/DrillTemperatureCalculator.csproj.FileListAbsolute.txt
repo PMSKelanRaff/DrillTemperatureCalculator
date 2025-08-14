@@ -1,0 +1,10 @@
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\bin\Debug\DrillTemperatureCalculator.exe.config
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\bin\Debug\DrillTemperatureCalculator.exe
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\bin\Debug\DrillTemperatureCalculator.pdb
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\obj\Debug\DrillTemperatureCalculator.csproj.AssemblyReference.cache
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\obj\Debug\DrillTemperatureCalculator.DrillTemperatureCalculator.resources
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\obj\Debug\DrillTemperatureCalculator.Properties.Resources.resources
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\obj\Debug\DrillTemperatureCalculator.csproj.GenerateResource.cache
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\obj\Debug\DrillTemperatureCalculator.csproj.CoreCompileInputs.cache
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\obj\Debug\DrillTemperatureCalculator.exe
+C:\Users\KelanRafferty\source\repos\DrillTemperatureCalculator\DrillTemperatureCalculator\obj\Debug\DrillTemperatureCalculator.pdb
